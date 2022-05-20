@@ -1,4 +1,4 @@
-This bundle includes the released features from our group. This bundle is intended for users. Currently, the content of the bundle is as follows:
+**This bundle is intended for Rodin Users.** The bundle includes the released features from our group. Currently, the content of the bundle is as follows:
 * Rodin Product 3.6.0.202105121522-77c344946
 * Rodin Handbook 2.5.0.201606291411
 * CamilleX 2.1.1.release

@@ -2,4 +2,10 @@ This is the main page for the Rodin Bundles, based on the [Rodin Platform](https
 ***
 * [Introduction](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Introduction) - a brief introduction to the Rodin bundles.
 * [How to get and install the Rodin bundles](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Installation) - information about downloading and installing the Rodin bundles.
-* [Developer guide](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Developer-guide)
+* [Developer guide](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Developer-guide) - How to build and contribute.
+***
+### Latest News
+* 12/01/2022: [v3.6.0-2112](https://github.com/eventB-Soton/Rodin-Bundles/releases/tag/v3.6.0-2112) - Version 3.6.0 December 2021 Bundle is available.
+* 16/07/2021: [v3.6.0-2107](https://github.com/eventB-Soton/Rodin-Bundles/releases/tag/v3.6.0-2107) - Version 3.6.0 July 2021 Bundle is availabe.
+* 03/12/2020: [v3.5.0-2012](https://github.com/eventB-Soton/Rodin-Bundles/releases/tag/v3.5.0-2012) - Version 3.5.0 December 2020 Bundle is available.
+* 21/09/2020: [v0.0.0](https://github.com/eventB-Soton/Rodin-Bundles/releases/tag/v0.0.0) - Initial version is available.

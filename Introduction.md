@@ -1,4 +1,4 @@
-
+The Rodin platform is an extensible Eclipse-based tool supporting the [Event-B](https://wiki.event-b.org) modelling method. For convenience, we maintain different bundles of the Rodin platform with useful features for users (Releases bundle) and developers (Baseline and Target bundles).
 * [Releases](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Releases-bundle): includes the released features from our group
-* Baseline: includes the released features including their source and tests (SDK) from our group. This bundle is intended for developers and to be used as the API baseline.
-* Target: includes the released features including their source and tests (SDK) from our group. Additionally, this bundle also include the SDK of Eclipse features that our features depend on. This bundle is intended for developers and to be used as the target platform.
+* [Baseline](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Baseline-bundle): includes the released features including their source and tests (SDK) from our group. This bundle is intended for developers and to be used as the API baseline.
+* [Target](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Target-bundle): includes the released features including their source and tests (SDK) from our group. Additionally, this bundle also include the SDK of Eclipse features that our features depend on. This bundle is intended for developers and to be used as the target platform.

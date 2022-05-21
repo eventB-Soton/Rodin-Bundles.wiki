@@ -6,6 +6,7 @@
   * [Target Bundle](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Target-bundle)
 ***
 * [Installation](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Installation)
+  * [Requirements](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Requirements)
 ***
 * [Developer Guide](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Developer-guide)
 ***

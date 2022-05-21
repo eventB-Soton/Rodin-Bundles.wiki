@@ -1,13 +1,9 @@
 To update the Rodin Bundles, please follow the steps below:
 1. [Fork and clone](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Fork-rodin-bundles-repository) - Fork this repository and create a cloned local repository.
-1. Update the Rodin platform base.
+1. [Update the Rodin platform base](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Update-rodin-platform-base) - Update the Rodin bundles to use the latest Rodin Platform base.
 1. Update the features.
 1. Create a pull request.
 1. Create a release.
-
-## Fork Repository
-* [Fork](https://github.com/eventB-Soton/Rodin-Bundles/fork) this repository to your GitHub space
-* Clone the forked repository to create a local repository.
 
 ## Update the Rodin Platform Base
 * To update to the latest Rodin Platform, we need the latest developer package, which can be downloaded from the [Core Rodin Platform on SourceForge](https://sourceforge.net/projects/rodin-b-sharp/files/Core_Rodin_Platform/). Download the latest archive (i.e., the *zip* file with the name starting with *org.rodinp.dev*) from the latest Rodin Platform folder (e.g., *3.7*). Unzip the archive into a folder (**Note** the zip does not contain a folder so you should create the folder first).

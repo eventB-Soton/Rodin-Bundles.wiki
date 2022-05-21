@@ -8,6 +8,7 @@
 * [Installation](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Installation)
     * [Requirements](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Requirements)
     * [Download](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Download)
+    * [Usage](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Usage)
 ***
 * [Developer Guide](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Developer-guide)
 ***

@@ -12,5 +12,6 @@
 ***
 * [Developer Guide](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Developer-guide)
     * [Fork and Clone](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Fork-rodin-bundles-repository)
+    * [Update the Rodin Platform Base](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Update-the-rodin-platform-base)
 ***
 * [Related Repositories](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Related-repositories)

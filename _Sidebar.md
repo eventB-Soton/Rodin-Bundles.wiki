@@ -11,5 +11,6 @@
     * [Usage](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Usage)
 ***
 * [Developer Guide](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Developer-guide)
+    * [Fork and Clone](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Fork-rodin-bundles-repository)
 ***
 * [Related Repositories](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Related-repositories)

@@ -1,2 +1,4 @@
-
-[Clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
+We do not work directly on this repository but will fork and contribute the changes via pull requests.
+* [Fork](https://github.com/eventB-Soton/Rodin-Bundles/fork) this repository to your GitHub space
+* [Clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) the forked repository to create a local repository.
+* [Add a remote](https://docs.github.com/en/get-started/getting-started-with-git/managing-remote-repositories) to track the main repository, i.e. with the URL `https://github.com/eventB-Soton/Rodin-Bundles.git` (for HTTPS) or `git@github.com:eventB-Soton/Rodin-Bundles.git` (for SSH).

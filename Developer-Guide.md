@@ -33,7 +33,6 @@ To update the Rodin Bundles, please follow the steps below:
     * org.rodinp.platform.tests.source
     * org.eclipse.sdk
     * org.eclipse.emf.sdk
-    * org.eclipse.gmf.sdk
     * org.eclipse.egit (also for Releases)
 
 * Run *mvn clean verify* from the top folder level to build the bundles with the new Rodin Platform base.

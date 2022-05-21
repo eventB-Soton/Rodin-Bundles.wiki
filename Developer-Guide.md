@@ -1,5 +1,5 @@
 To update the Rodin Bundles, please follow the steps below:
-1. Fork this repository and create a cloned local repository.
+1. [Fork and clone](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Fork-rodin-bundles-repository) - Fork this repository and create a cloned local repository.
 1. Update the Rodin platform base.
 1. Update the features.
 1. Create a pull request.

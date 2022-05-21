@@ -1,12 +1,13 @@
 * [Wiki Home](https://github.com/eventB-Soton/Rodin-Bundles/wiki)
 ***
 * [Introduction](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Introduction)
-  * [Releases Bundle](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Releases-bundle)
-  * [Baseline Bundle](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Baseline-bundle)
-  * [Target Bundle](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Target-bundle)
+    * [Releases Bundle](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Releases-bundle)
+    * [Baseline Bundle](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Baseline-bundle)
+    * [Target Bundle](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Target-bundle)
 ***
 * [Installation](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Installation)
-  * [Requirements](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Requirements)
+    * [Requirements](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Requirements)
+    * [Download](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Download)
 ***
 * [Developer Guide](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Developer-guide)
 ***

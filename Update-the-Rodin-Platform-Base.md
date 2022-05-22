@@ -1,4 +1,7 @@
-* To update to the latest Rodin Platform, we need the latest developer package, which can be downloaded from the [Core Rodin Platform on SourceForge](https://sourceforge.net/projects/rodin-b-sharp/files/Core_Rodin_Platform/). Download the latest archive (i.e., the *zip* file with the name starting with *org.rodinp.dev*) from the latest Rodin Platform folder (e.g., *3.7*). Unzip the archive into a folder (**Note** the zip does not contain a folder so you should create the folder first).
+## Get the Latest Developer Package
+To update to the latest Rodin Platform, we need the latest developer package
+* Download the latest developer package from the [Core Rodin Platform on SourceForge](https://sourceforge.net/projects/rodin-b-sharp/files/Core_Rodin_Platform/). This is the *zip* file with the name starting with *org.rodinp.dev* from the latest Rodin Platform folder (e.g., *3.7*). 
+* Unzip the archive into the `org.rodin.dev` folder (**Note** the zip does not contain a folder so you should create the folder first).
 
 * Update the *rodin-version* in *ac.soton.rodinp.releng/pom.xml* to match the version of the based Rodin Platform. For 3.7.0, it is *rodin-3.7.0.202204290954-46a4e4e99*
 

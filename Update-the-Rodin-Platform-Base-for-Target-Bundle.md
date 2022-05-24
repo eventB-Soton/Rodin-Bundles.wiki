@@ -40,11 +40,12 @@ includeLaunchers="true">
    </configurations>
 ````
 
-* Update the following feature versions using the format 'x.x.x.qualifier'. The latest versions of the features can be found on the corresponding update sites. 
+* Update the following feature versions using the format `x.x.x.qualifier`. The latest versions of the features can be found on the corresponding update sites. 
     * `org.rodinp.platform`: The latest version is in the Rodin platform (Rodin Platform Feature)
-    * `org.eclipse.egit`: *Eclipse 2021-12 - http://download.eclipse.org/releases/2021-12* (Git integration for Eclipse)
     * `org.eventb.ide.source`: The latest version is in the Rodin platform (Event-B Modeling Environment)
     * `org.rodinp.platform.source`: The latest version is in the Rodin platform (Rodin Platform Feature)
     * `org.rodinp.platform.tests.source`: The latest version is in the Rodin platform (Rodin Platform Feature)
     * `org.eclipse.sdk`: *Eclipse 2021-12 - http://download.eclipse.org/releases/2021-12* (Eclipse Project SDK)
+    * `org.eclipse.egit`: *Eclipse 2021-12 - http://download.eclipse.org/releases/2021-12* (Git integration for Eclipse)
     * `org.eclipse.emf.sdk`: *Eclipse 2021-12 - http://download.eclipse.org/releases/2021-12* (EMF - Eclipse Modeling Framework SDK)
+    * `org.eclipse.xtext`: *Eclipse 2021-12 - http://download.eclipse.org/releases/2021-12* (Xtext Complete SDK)

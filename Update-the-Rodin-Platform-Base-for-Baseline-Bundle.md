@@ -3,10 +3,10 @@
 * Update `<version>` attribute to match the version of the Rodin Platform using `SNAPSHOT` suffix, e.g., `<version>3.7.0-SNAPSHOT</version>` for Rodin 3.7.0.
 * Update the `<bundle-suffix>` properties to match the build, e.g., `<bundle-suffix>BL2206</bundle-suffix>` for June 2020 Baseline Bundle.
 
-### Update the Releases Bundle Rodin.product file
-* Open the `org.soton.rodinp.releases/Rodin.product` in your favourite editor.
+### Update the Baseline Bundle Rodin.product file
+* Open the `org.soton.rodinp.baseline/Rodin.product` in your favourite editor.
 
-* Update the version of the product to match the latest Rodin version and the bundle suffix. For example, for Rodin 3.7.0 and June 2022 Releases Bundle, the `product` entry is as follows.
+* Update the version of the product to match the latest Rodin version and the bundle suffix. For example, for Rodin 3.7.0 and June 2022 Baseline Bundle, the `product` entry is as follows.
 ````
 <product name="Rodin Platform"
 uid="org.rodinp.platform.product"

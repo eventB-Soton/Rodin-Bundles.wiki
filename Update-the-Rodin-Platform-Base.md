@@ -12,9 +12,14 @@ unzip org.rodinp.dev-x.x.x-xxxxxxxxx.zip -d org.rodin.dev
 ### Update the Releases Bundle POM file
 * Open `ac.soton.rodinp.releases/pom.xml` in your favourite editor.
 * Update `<version>` attribute to match the version of the Rodin Platform using `SNAPSHOT` suffix, e.g., `<version>3.7.0-SNAPSHOT</version>` for Rodin 3.7.0.
-* Update the `<bundle-suffix>' properties to match the build, e.g., `<bundle-suffix>RL2206</bundle-suffix>` for June 2020 Releases Bundle.
+* Update the '<bundle-suffix>' properties to match the build, e.g., '<bundle-suffix>RL2206</bundle-suffix>' for June 2020 Releases Bundle.
 
 ### Update the Releases Bundle Rodin.product file
+* Update the version of the product to match the latest Rodin version and the bundle suffix. For example, for Rodin 3.7.0 and June 2022 Releases Bundle, the product entry is as follows.
+````
+<product name="Rodin Platform" uid="org.rodinp.platform.product" id="org.rodinp.platform.product" application="org.eclipse.ui.ide.workbench" version="3.7.0.202204290954-46a4e4e99-RL2206" useFeatures="true" includeLaunchers="true">
+````
+
 * Download the latest [Rodin.product](https://sourceforge.net/p/rodin-b-sharp/rodincore/ci/master/tree/org.rodinp.platform/Rodin.product) from the RodinCore Git repository.
 
 * Update the *rodin-version* in *ac.soton.rodinp.releng/pom.xml* to match the version of the based Rodin Platform. For 3.7.0, it is *rodin-3.7.0.202204290954-46a4e4e99*

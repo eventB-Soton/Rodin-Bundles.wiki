@@ -4,8 +4,6 @@
 * Update the '<bundle-suffix>' properties to match the build, e.g., '<bundle-suffix>RL2206</bundle-suffix>' for June 2020 Releases Bundle.
 
 ### Update the Releases Bundle Rodin.product file
-* Download the latest [Rodin.product](https://sourceforge.net/p/rodin-b-sharp/rodincore/ci/master/tree/org.rodinp.platform/Rodin.product) from the RodinCore Git repository.
-
 * Update the version of the product to match the latest Rodin version and the bundle suffix. For example, for Rodin 3.7.0 and June 2022 Releases Bundle, the 'product' entry is as follows.
 ````
 <product name="Rodin Platform"
@@ -17,7 +15,7 @@ useFeatures="true"
 includeLaunchers="true">
 ````
 
-* Make sure '<configurations>' and '<launcherArgs>' entries are the same as the latest 'Rodin.product' downloaded earlier. For example, for Rodin 3.7.0, they are as follows.
+* Make sure '<configurations>' and '<launcherArgs>' entries are the same as the latest [Rodin.product](https://sourceforge.net/p/rodin-b-sharp/rodincore/ci/master/tree/org.rodinp.platform/Rodin.product) from the RodinCore Git repository. For example, for Rodin 3.7.0, they are as follows.
 ````
    <launcherArgs>
       <vmArgs>-Dosgi.requiredJavaVersion=11

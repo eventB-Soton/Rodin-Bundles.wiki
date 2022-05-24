@@ -39,3 +39,6 @@ includeLaunchers="true">
       <plugin id="org.eclipse.update.configurator" autoStart="false" startLevel="4" />
    </configurations>
 ````
+
+* Update the following feature versions. The latest versions of the features can be found on the corresponding update sites.
+    * 'org.rodinp.platform': The latest version is in the Rodin platform.

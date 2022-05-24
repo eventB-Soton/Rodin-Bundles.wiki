@@ -7,14 +7,20 @@ rm org.rodin.dev/*
 unzip org.rodinp.dev-x.x.x-xxxxxxxxx.zip -d org.rodin.dev
 ````
 
-* Update the *rodin-version* in *ac.soton.rodinp.releng/pom.xml* to match the version of the based Rodin Platform. For 3.7.0, it is *rodin-3.7.0.202204290954-46a4e4e99*
+## Update the Releases Bundle
 
-* Update the developer package in *ac.soton.rodinp.releng/pom.xml*. The entry is *<rodin-dev>* which should be the name of the folder where the developer package is unzipped.
+### Update the Releases Bundle POM file
+* Open `ac.soton.rodinp.releases/pom.xml` in your favourite editor.
+* Update `<version>` attribute to match the version of the Rodin Platform using `SNAPSHOT` suffix, e.g., `<version>3.7.0-SNAPSHOT</version>` for Rodin 3.7.0.
+* Update the `<bundle-suffix>' properties to match the build, e.g., `<bundle-suffix>RL2206</bundle-suffix>` for June 2020 Releases Bundle.
+
+### Update the Releases Bundle Rodin.product file
+* Download the latest [Rodin.product](https://sourceforge.net/p/rodin-b-sharp/rodincore/ci/master/tree/org.rodinp.platform/Rodin.product) from the RodinCore Git repository.
+
+* Update the *rodin-version* in *ac.soton.rodinp.releng/pom.xml* to match the version of the based Rodin Platform. For 3.7.0, it is *rodin-3.7.0.202204290954-46a4e4e99*
 
 * Update the Eclipse Releases Update Site to match the Eclipse version of the Rodin Platform, for example, for Rodin 3.7.0, it is *2021-12*
 
-* Update the *<version>* number of the different bundles to match the version number of the Rodin Platform, and update the *<bundle-suffix>* accordingly.
-    * For releases, edit *<version>* entry in *ac.soton.rodinp.releases/pom.xml*, e.g., for Rodin 3.7.0 to *<version>3.7.0-SNAPSHOT</version>*. Also edit *<bundle-suffix>* to the bundle version, e.g., *RL2206* for June 2022 build.
     * For baseline, edit *<version>* entry in *ac.soton.rodinp.baseline/pom.xml*, e.g., for Rodin 3.7.0 to *<version>3.7.0-SNAPSHOT</version>*. Also edit *<bundle-suffix>* to the bundle version, e.g., *BL2206* for June 2022 build.
     * For target, edit *<version>* entry in *ac.soton.rodinp.target/pom.xml*, e.g., for Rodin 3.7.0 to *<version>3.7.0-SNAPSHOT</version>*. Also edit *<bundle-suffix>* to the bundle version, e.g., *TG2206* for June 2022 build.
 

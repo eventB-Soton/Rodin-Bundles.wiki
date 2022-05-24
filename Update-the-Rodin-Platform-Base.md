@@ -5,5 +5,3 @@
     * org.eclipse.sdk
     * org.eclipse.emf.sdk
     * org.eclipse.egit (also for Releases)
-
-* Run *mvn clean verify* from the top folder level to build the bundles with the new Rodin Platform base.

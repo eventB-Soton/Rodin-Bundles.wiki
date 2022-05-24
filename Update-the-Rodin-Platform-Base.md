@@ -8,6 +8,6 @@ To update the Rodin platform base, please follow the steps below.
 
 * [Update the Target Bundle](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Update-the-Rodin-Platform-Base-for-the-Target-Bundle) - Update the Rodin platform base for the Target bundle.
 
-* [Update the RelEng POM file](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Update-the-Rodin-Platform-Base-for-RelEng-POM-file) - Update the update sites information, etc. in the RelEng POM file.
+* [Update the RelEng POM file](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Update-the-Rodin-Platform-Base-for-the-RelEng-POM-file) - Update the update sites information, etc. in the RelEng POM file.
 
 * [Build all the bundles](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Build-the-Bundles-to-Update-the-Rodin-Platform-Base) - Build all the bundles to update the Rodin Platform base (fingers crossed).

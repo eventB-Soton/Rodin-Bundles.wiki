@@ -3,7 +3,7 @@ This is the main page for the Rodin Bundles, based on the [Rodin Platform](https
 ***
 
 * [Introduction](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Introduction) - a brief introduction to the Rodin bundles.
-* [How to get and install the Rodin bundles](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Installation) - information about downloading and installing the Rodin bundles.
+* [How to get the Rodin bundles](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Installation) - information about downloading and installing the Rodin bundles.
 * [Developer guide](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Developer-guide) - how to build and contribute.
 * [Related repositories](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Related-repositories) - links to related repositories for the Rodin bundles.
 

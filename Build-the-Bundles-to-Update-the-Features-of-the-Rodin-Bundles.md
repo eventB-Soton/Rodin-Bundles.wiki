@@ -18,4 +18,4 @@
 [INFO] ------------------------------------------------------------------------
 ````
 
-* 
+* The bundles be found inside the `target/products` folder of each individual bundle folder. You should test each bundle to check if they work as expected.

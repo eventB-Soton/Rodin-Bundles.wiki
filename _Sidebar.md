@@ -15,5 +15,6 @@
     * [Update the Rodin Platform Base](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Update-the-rodin-platform-base)
         * [Get the Latest Developer Package](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Download-the-Latest-Developer-Package)
         * [For Releases Bundle](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Update-the-Rodin-Platform-Base-for-Releases-Bundle)
+        * [For Baseline Bundle](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Update-the-Rodin-Platform-Base-for-Baseline-Bundle)
 ***
 * [Related Repositories](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Related-repositories)

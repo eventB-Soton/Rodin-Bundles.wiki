@@ -19,3 +19,5 @@
 ````
 
 * The bundles be found inside the `target/products` folder of each individual bundle folder. You should test each bundle to check if they work as expected.
+    * Check the information in *About Rodin Platform*
+    * Check the information in *About Rodin Platform* > *Installation Details*

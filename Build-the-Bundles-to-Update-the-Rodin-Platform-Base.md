@@ -1,5 +1,8 @@
-* Run `mvn clean verify` from the top folder level to build the bundles with the new Rodin Platform base. If everything is good, you should see something like this. (It could take up to 30 minutes for the first build, subsequent builds will be much faster).
+* Run `mvn clean verify` from the top folder level to build the bundles with the new Rodin Platform base. 
+
+* If everything is good, you should see something like this. (It could take up to 30 minutes for the first build, subsequent builds will be much faster).
 ````
+...
 [INFO] ------------------------------------------------------------------------
 [INFO] Reactor Summary:
 [INFO] 

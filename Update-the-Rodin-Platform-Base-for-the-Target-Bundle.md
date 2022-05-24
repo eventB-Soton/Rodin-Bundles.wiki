@@ -48,4 +48,4 @@ includeLaunchers="true">
     * `org.eclipse.sdk`: *Eclipse 2021-12 - http://download.eclipse.org/releases/2021-12* (Eclipse Project SDK)
     * `org.eclipse.egit`: *Eclipse 2021-12 - http://download.eclipse.org/releases/2021-12* (Git integration for Eclipse)
     * `org.eclipse.emf.sdk`: *Eclipse 2021-12 - http://download.eclipse.org/releases/2021-12* (EMF - Eclipse Modeling Framework SDK)
-    * `org.eclipse.xtext`: *Eclipse 2021-12 - http://download.eclipse.org/releases/2021-12* (Xtext Complete SDK)
+    * `org.eclipse.xtext.sdk`: *Eclipse 2021-12 - http://download.eclipse.org/releases/2021-12* (Xtext Complete SDK)

@@ -12,9 +12,9 @@
 
     * `ac.soton.eventb.roseEditor.sdk`: *Rodin Plug-ins - http://rodin-b-sharp.sourceforge.net/updates* (Rose Event-B Editor SDK).
 
-    * `org.eventb.smt`: 
+    * `org.eventb.smt`: *Rodin Plug-ins - http://rodin-b-sharp.sourceforge.net/updates* (SMT Solvers).
 
-    * `de.prob2.feature`: 
+    * `de.prob2.feature`: *ProB - http://www.stups.hhu.de/prob_updates_rodin3* (ProB for Rodin3)
 
     * `ch.ethz.eventb.utils.sdk`: *Rodin Plug-ins - http://rodin-b-sharp.sourceforge.net/updates* (Event-B Utilities SDK).
 
@@ -36,9 +36,9 @@
 
     * `ac.soton.eventb.emf.containment.sdk`: *Rodin Plug-ins - http://rodin-b-sharp.sourceforge.net/updates* (Event-B EMF Containment SDK).
 
-    * `org.eclipse.gmf.sdk`:
+    * `org.eclipse.gmf.sdk`: *GMF Tooling Update Site - https://download.eclipse.org/modeling/gmp/gmf-tooling/updates/releases* (Graphical Modeling Framework (GMF) Tooling SDK).
 
-    * `org.eclipse.rmf.reqif10.pror.sdk.feature`: 
+    * `org.eclipse.rmf.reqif10.pror.sdk.feature`: *RMF Update Site - https://download.eclipse.org/rmf/updates/releases* (RMF ProR Feature).
 
-    * `org.eclipse.sphinx.sdk`:
+    * `org.eclipse.sphinx.sdk`: *Sphinx Update Site - https://download.eclipse.org/sphinx/releases/0.11.x* (Sphinx SDK).
 * Add any new features as necessary.

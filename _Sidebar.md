@@ -20,5 +20,6 @@
         * [For the RelEng POM file](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Update-the-Rodin-Platform-Base-for-the-RelEng-POM-file)
         * [Build the bundles](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Build-the-Bundles-to-Update-the-Rodin-Platform-Base)
     * [Update the Features](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Update-the-Features-for-the-Rodin-Bundles)
+        * [For the Releases Bundle](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Update-the-Features-for-the-Releases-Bundle)
 ***
 * [Related Repositories](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Related-repositories)

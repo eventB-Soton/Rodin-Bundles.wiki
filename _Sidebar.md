@@ -22,5 +22,6 @@
     * [Update the Features](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Update-the-Features-for-the-Rodin-Bundles)
         * [For the Releases Bundle](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Update-the-Features-for-the-Releases-Bundle)
         * [For the Baseline Bundle](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Update-the-Features-for-the-Baseline-Bundle)
+        * [For the Target Bundle](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Update-the-Features-for-the-Target-Bundle)
 ***
 * [Related Repositories](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Related-repositories)

@@ -39,7 +39,3 @@ includeLaunchers="true">
       <plugin id="org.eclipse.update.configurator" autoStart="false" startLevel="4" />
    </configurations>
 ````
-
-* Update the following feature versions. The latest versions of the features can be found in the corresponding update sites.
-    * 'org.rodinp.platform': The latest version is in the Rodin platform.
-    * 'org.eclipse.egit': *Eclipse 2021-12 - http://download.eclipse.org/releases/2021-12* (Git integration for Eclipse)

@@ -40,6 +40,6 @@ includeLaunchers="true">
    </configurations>
 ````
 
-* Update the following feature versions using the format 'x.x.x.qualifier'. The latest versions of the features can be found on the corresponding update sites. 
-    * 'org.rodinp.platform': The latest version is in the Rodin platform.
-    * 'org.eclipse.egit': *Eclipse 2021-12 - http://download.eclipse.org/releases/2021-12* (Git integration for Eclipse)
+* Update the following feature versions using the format `x.x.x.qualifier`. The latest versions of the features can be found on the corresponding update sites. 
+    * `org.rodinp.platform`: The latest version is in the Rodin platform.
+    * `org.eclipse.egit`: *Eclipse 2021-12 - http://download.eclipse.org/releases/2021-12* (Git integration for Eclipse)

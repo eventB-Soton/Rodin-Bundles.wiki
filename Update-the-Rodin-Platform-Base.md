@@ -33,3 +33,7 @@ unzip org.rodinp.dev-x.x.x-xxxxxxxxx.zip -d org.rodin.dev
 
 * Make sure `<configurations>` and `<launcherArgs>` are the same as the new `Rodin.product`
 * Run *mvn clean verify* from the top folder level to build the bundles with the new Rodin Platform base.
+
+* Update the following feature versions. The latest versions of the features can be found in the corresponding update sites.
+    * 'org.rodinp.platform': The latest version is in the Rodin platform.
+    * 'org.eclipse.egit': *Eclipse 2021-12 - http://download.eclipse.org/releases/2021-12* (Git integration for Eclipse)

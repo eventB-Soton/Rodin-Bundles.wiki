@@ -17,7 +17,7 @@ useFeatures="true"
 includeLaunchers="true">
 ````
 
-* Make sure '<configurations>' and '<launcherArgs>' entries are the same as the latest [Rodin.product](https://sourceforge.net/p/rodin-b-sharp/rodincore/ci/master/tree/org.rodinp.platform/Rodin.product) from the RodinCore Git repository. For example, for Rodin 3.7.0, they are as follows.
+* Make sure 'configurations' and 'launcherArgs' entries are the same as the latest [Rodin.product](https://sourceforge.net/p/rodin-b-sharp/rodincore/ci/master/tree/org.rodinp.platform/Rodin.product) from the RodinCore Git repository. For example, for Rodin 3.7.0, they are as follows.
 ````
    <launcherArgs>
       <vmArgs>-Dosgi.requiredJavaVersion=11

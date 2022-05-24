@@ -1,7 +1,8 @@
-* Update the feature version for *org.rodinp.platform* to the latest in the corresponding *Rodin.product* file for each bundle. For Rodin 3.7.0, it should be *3.7.0.qualifier*. For target bundle, the following features also need to be updated:
-    * org.eventb.ide.source
-    * org.rodinp.platform.source
-    * org.rodinp.platform.tests.source
-    * org.eclipse.sdk
-    * org.eclipse.emf.sdk
-    * org.eclipse.egit (also for Releases)
+In order to update the Rodin platform base, please follow the steps below.
+* [Get the Latest Developer Package](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Download-the-Latest-Developer-Package) - Download the latest developer package for the Rodin platform.
+
+* [Update the Releases Bundle](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Update-the-Rodin-Platform-Base-for-Releases-Bundle) - Update the Rodin platform base for the Releases bundle.
+
+* [Update the Baseline Bundle](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Update-the-Rodin-Platform-Base-for-Baseline-Bundle) - Update the Rodin platform base for the Baseline bundle.
+
+* [Update the Target Bundle](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Update-the-Rodin-Platform-Base-for-Target-Bundle) - Update the Rodin platform base for the Target bundle.

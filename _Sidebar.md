@@ -17,5 +17,6 @@
         * [For Releases Bundle](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Update-the-Rodin-Platform-Base-for-Releases-Bundle)
         * [For Baseline Bundle](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Update-the-Rodin-Platform-Base-for-Baseline-Bundle)
         * [For Target Bundle](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Update-the-Rodin-Platform-Base-for-Target-Bundle)
+        * [For RelEng POM file](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Update-the-Rodin-Platform-Base-for-RelEng-POM-file)
 ***
 * [Related Repositories](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Related-repositories)

@@ -1,4 +1,4 @@
-In order to update the Rodin platform base, please follow the steps below.
+To update the Rodin platform base, please follow the steps below.
 
 * [Get the Latest Developer Package](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Download-the-Latest-Developer-Package) - Download the latest developer package for the Rodin platform.
 

@@ -24,5 +24,6 @@
         * [For the Baseline Bundle](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Update-the-Features-for-the-Baseline-Bundle)
         * [For the Target Bundle](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Update-the-Features-for-the-Target-Bundle)
         * [Build the bundles](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Build-the-Bundles-to-Update-the-Features-of-the-Rodin-Bundles)
+    * [Create a Pull Request](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Create-a-Pull-Request-to-the-Update-the-Main-Repository)
 ***
 * [Related Repositories](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Related-repositories)

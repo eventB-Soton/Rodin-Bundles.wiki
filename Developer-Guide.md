@@ -8,5 +8,5 @@ To update the Rodin Bundles, please follow the steps below:
 
 1. [Create a pull request](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Create-a-Pull-Request-to-the-Update-the-Main-Repository) - Create a pull request to update this repository.
 
-1. [Create a release and update the wiki].
+1. [Create a release](https://github.com/eventB-Soton/Rodin-Bundles/wiki/Create-a-New-Release) - An admin of the main repository to create a new release and update the Wiki.
 

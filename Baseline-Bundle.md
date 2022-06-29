@@ -1,5 +1,5 @@
-**This bundle is intended for developers and to be used as the API baseline.** This bundle includes the released features including their source and tests (SDK) from our group. Currently, the content of the bundle (v3.6.0-BL2112) is as follows
-* Rodin Product 3.6.0.202105121522-77c344946
+**This bundle is intended for developers and to be used as the API baseline.** This bundle includes the released features including their source and tests (SDK) from our group. Currently, the content of the bundle (v3.7.0-BL2206) is as follows
+* Rodin Platform 3.7.0.202204290954-46a4e4e99
 * Rodin Handbook 2.5.0.201606291411
 * CamilleX SDK 2.1.1.release
 * UML-B Statemachines SDK 4.0.1.release

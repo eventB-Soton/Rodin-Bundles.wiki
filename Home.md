@@ -10,6 +10,7 @@ This is the main page for the Rodin Bundles, based on the [Rodin Platform](https
 ***
 
 ### Latest News
+* 11/06/2026: [v3.7.0-2306](https://github.com/eventB-Soton/Rodin-Bundles/releases/tag/v3.7.0-2306) - Version 3.8.0 June 2023 Bundles are available.
 * 27/06/2022: [v3.7.0-2206](https://github.com/eventB-Soton/Rodin-Bundles/releases/tag/v3.7.0-2206) - Version 3.7.0 June 2022 Bundles are available.
 * 12/01/2022: [v3.6.0-2112](https://github.com/eventB-Soton/Rodin-Bundles/releases/tag/v3.6.0-2112) - Version 3.6.0 December 2021 Bundles are available.
 * 16/07/2021: [v3.6.0-2107](https://github.com/eventB-Soton/Rodin-Bundles/releases/tag/v3.6.0-2107) - Version 3.6.0 July 2021 Bundles are available.
